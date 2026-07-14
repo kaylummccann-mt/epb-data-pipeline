@@ -1,6 +1,6 @@
 -include .env
 
-WORKSPACE_LOCATION="/Users/kaylum/Projects/MHCLG/epb-data-pipeline"
+WORKSPACE_LOCATION ?= $(CURDIR)
 PROFILE_NAME="default"
 
 test:
